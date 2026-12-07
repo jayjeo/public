@@ -3,5 +3,5 @@
 - Jeong, Deokjae. (2026)
 - Journal of Human Capital, 20(3), 422-461
 - [https://doi.org/10.1086/741543](https://doi.org/10.1086/741543)
-- Use LScode.do
+- Use LScode.do for the replication
 
